@@ -1,0 +1,40 @@
+Course: CS213 - Object Oriented Programming (2026-2027)
+Assignment: Assignment 3 - Board Game Framework
+Lab / Section: S23
+TA Name: Esraa
+GitHub Private Repo: https://github.com/omerehab25907-ctrl/A3-oop.git
+
+-------------------------------------------------------------------------
+Team Members (Ordered by Student ID from Smallest to Largest):
+-------------------------------------------------------------------------
+
+1. Student 1 (Smallest ID):
+   - Name: Abobakr Mohamed Hassan Abdallah
+   - ID: 20250008
+   - Email: 20250008@stud.fci-cu.edu.eg
+   - Individual Games (Part 2): #1 SUS, #2 Four-in-a-row
+
+2. Student 2:
+   - Name: Ziad Ahmed Abdallah
+   - ID: 20250244
+   - Email: 20250244@stud.fci-cu.edu.eg
+   - Individual Games (Part 2): #3 5x5 Tic-Tac-Toe, #4 Word Tic-Tac-Toe
+
+3. Student 3:
+   - Name: Omar Ehab Sayed Roby
+   - ID: 20250817
+   - Email: 20250817@stud.fci-cu.edu.eg
+   - Individual Games (Part 2): #5 Misere Tic-Tac-Toe, #6 Diamond Tic-Tac-Toe
+
+4. Student 4 (Largest ID):
+   - Name: Reyan Saeed Ali Omran
+   - ID: 20253071
+   - Email: 20253071@stud.fci-cu.edu.eg
+   - Individual Games (Part 2): #7 4x4 Tic-Tac-Toe, #8 Pyramid Tic-Tac-Toe
+
+-------------------------------------------------------------------------
+Selected Group Games (Task 2):
+-------------------------------------------------------------------------
+- Part 1 Game 1: [e.g., #9 Numerical Tic-Tac-Toe]
+- Part 1 Game 2: [e.g., #10 Obstacles Tic-Tac-Toe]
+- Part 2 Game 3: [e.g., #11 Infinity Tic-Tac-Toe]
